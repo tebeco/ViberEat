@@ -3,6 +3,17 @@
 ##
 ## Get latest from https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
+
+# macOS metadata
+.DS_Store
+._*
+
+# Local Aspire and frontend build output
+.aspire/
+dist/
+dist-ssr/
+*.tsbuildinfo
+
 # User-specific files
 *.rsuser
 *.suo
