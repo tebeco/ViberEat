@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../../VibeEat.Communications/src/VibeEat.Communications.Api.Dtos/VibeEat.Communications.Api.Dtos.csproj" />
+  </ItemGroup>
+</Project>
