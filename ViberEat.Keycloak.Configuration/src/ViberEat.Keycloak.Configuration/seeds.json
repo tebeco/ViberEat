@@ -9,5 +9,16 @@
     "requiredActions": [
       "UPDATE_PASSWORD"
     ]
+  },
+  {
+    "realm": "FooFood",
+    "username": "foofood-admin",
+    "email": "admin@foofood.com",
+    "realmRoles": [
+      "Admin"
+    ],
+    "requiredActions": [
+      "UPDATE_PASSWORD"
+    ]
   }
 ]
