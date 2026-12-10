@@ -22,4 +22,7 @@
   <Project Path="FooFood/src/FooFood.Api.Dtos/FooFood.Api.Dtos.csproj" />
   <Project Path="FooFood/src/FooFood.Api/FooFood.Api.csproj" />
   <Project Path="FooFood/test/FooFood.Api.Tests/FooFood.Api.Tests.csproj" />
+  <Project Path="KixFood/src/KixFood.Api.Dtos/KixFood.Api.Dtos.csproj" />
+  <Project Path="KixFood/src/KixFood.Api/KixFood.Api.csproj" />
+  <Project Path="KixFood/test/KixFood.Api.Tests/KixFood.Api.Tests.csproj" />
 </Solution>
