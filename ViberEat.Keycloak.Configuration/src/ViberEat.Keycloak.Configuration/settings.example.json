@@ -1,0 +1,18 @@
+{
+  "origins": {
+    "ViberEatAuthority": "https://vibereat-authority.example.test",
+    "CheckoutSystemAuthority": "https://checkout-system-authority.example.test"
+  },
+  "callbacks": {
+    "viber-consumer": "https://consumer.example.test/callback",
+    "vibereat-emails-web": "https://inbox.example.test/callback",
+    "viber-admin": "https://admin.example.test/callback",
+    "foofood-spa": "https://foofood.example.test/callback",
+    "kixfood-spa": "https://kixfood.example.test/callback",
+    "barfood-spa": "https://barfood.example.test/callback"
+  },
+  "barfoodInstances": {
+    "example-one": "example-vendor-one",
+    "example-two": "example-vendor-two"
+  }
+}

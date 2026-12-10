@@ -1,0 +1,30 @@
+[
+  {
+    "realm": "admins",
+    "count": 1,
+    "purpose": "central-bootstrap",
+    "realmRoles": ["Admin"],
+    "requiredActions": ["UPDATE_PASSWORD"]
+  },
+  {
+    "realm": "FooFood",
+    "username": "foofood-admin",
+    "email": "admin@foofood.com",
+    "realmRoles": ["Admin"],
+    "requiredActions": ["UPDATE_PASSWORD"]
+  },
+  {
+    "realm": "KixFood",
+    "username": "kixfood-admin",
+    "email": "admin@kixfood.com",
+    "realmRoles": ["Admin"],
+    "requiredActions": ["UPDATE_PASSWORD"]
+  },
+  {
+    "realm": "BarFood",
+    "username": "barfood-admin",
+    "email": "admin@barfood.com",
+    "realmRoles": ["Admin"],
+    "requiredActions": ["UPDATE_PASSWORD"]
+  }
+]

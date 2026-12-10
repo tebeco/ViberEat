@@ -8,6 +8,7 @@
     <PackageReference Include="Aspire.Hosting.Dotnet" />
     <PackageReference Include="Aspire.Hosting.PostgreSQL" />
     <InternalsVisibleTo Include="ViberEat.AppHost.Tests" />
+    <ProjectReference Include="../../../ViberEat.Keycloak.Configuration/src/ViberEat.Keycloak.Configuration/ViberEat.Keycloak.Configuration.csproj" IsAspireProjectResource="false" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Aspire.Hosting.JavaScript" />

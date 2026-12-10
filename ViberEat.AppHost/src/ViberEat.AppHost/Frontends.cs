@@ -20,6 +20,7 @@ internal static class Frontends
             .WithReference(apis["admin-api"]).WaitFor(apis["admin-api"])
             .WithEnvironment("ADMIN_API_URL", apis["admin-api"].GetEndpoint("http"))
             .WithOtlpExporter(OtlpProtocol.HttpProtobuf);
+        LocalAuthorities.Add(builder, postgres, eaters, inbox, foo, kix, bar, admin);
         return eaters;
     }
 }

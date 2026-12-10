@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/ViberEat.Keycloak.Configuration/ViberEat.Keycloak.Configuration.csproj" />
+    <None Include="../../src/ViberEat.Keycloak.Configuration/settings.example.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../src/ViberEat.Keycloak.Configuration/seeds.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
