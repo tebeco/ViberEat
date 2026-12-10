@@ -10,4 +10,7 @@
   <Project Path="ViberEat.Referential/src/ViberEat.Referential.Api.Dtos/ViberEat.Referential.Api.Dtos.csproj" />
   <Project Path="ViberEat.Referential/src/ViberEat.Referential.Api/ViberEat.Referential.Api.csproj" />
   <Project Path="ViberEat.Referential/test/ViberEat.Referential.Api.Tests/ViberEat.Referential.Api.Tests.csproj" />
+  <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api.Dtos/ViberEat.Eaters.Api.Dtos.csproj" />
+  <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api/ViberEat.Eaters.Api.csproj" />
+  <Project Path="ViberEat.Eaters/test/ViberEat.Eaters.Api.Tests/ViberEat.Eaters.Api.Tests.csproj" />
 </Solution>
