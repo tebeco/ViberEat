@@ -13,4 +13,7 @@
   <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api.Dtos/ViberEat.Eaters.Api.Dtos.csproj" />
   <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api/ViberEat.Eaters.Api.csproj" />
   <Project Path="ViberEat.Eaters/test/ViberEat.Eaters.Api.Tests/ViberEat.Eaters.Api.Tests.csproj" />
+  <Project Path="ViberEaters.Admin/src/ViberEaters.Admin.Api.Dtos/ViberEaters.Admin.Api.Dtos.csproj" />
+  <Project Path="ViberEaters.Admin/src/ViberEaters.Admin.Api/ViberEaters.Admin.Api.csproj" />
+  <Project Path="ViberEaters.Admin/test/ViberEaters.Admin.Api.Tests/ViberEaters.Admin.Api.Tests.csproj" />
 </Solution>
