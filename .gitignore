@@ -435,3 +435,11 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Azure Functions developer settings and local builds
+**/local.settings.json
+**/.azurefunctions/
+.aspire/
+dist/
+dist-ssr/
+*.tsbuildinfo

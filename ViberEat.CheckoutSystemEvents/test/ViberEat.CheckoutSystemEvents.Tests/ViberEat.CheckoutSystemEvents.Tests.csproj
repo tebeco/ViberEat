@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/ViberEat.CheckoutSystemEvents/ViberEat.CheckoutSystemEvents.csproj" />
+    <ProjectReference Include="../../src/ViberEat.CheckoutSystemEvents.Dtos/ViberEat.CheckoutSystemEvents.Dtos.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+{
+  "stack": {
+    "runtime": "dotnet",
+    "language": "csharp"
+  }
+}

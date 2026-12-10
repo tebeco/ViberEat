@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../src/ViberEaters.Orchestrator/ViberEaters.Orchestrator.csproj" />
+    <ProjectReference Include="../../src/ViberEaters.Orchestrator.Dtos/ViberEaters.Orchestrator.Dtos.csproj" />
+  </ItemGroup>
+</Project>

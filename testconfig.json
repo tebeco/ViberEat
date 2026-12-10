@@ -1,0 +1,15 @@
+{
+  "$schema": "https://xunit.net/schema/current/xunit.testconfig.schema.json",
+  "platformOptions": {
+    "resultDirectory": "TestResults"
+  },
+  "commandLineOptions": {
+    "minimum-expected-tests": 1,
+    "report-trx": true
+  },
+  "xUnit": {
+    "parallelMode": "collections",
+    "maxParallelThreads": 2,
+    "parallelAlgorithm": "conservative"
+  }
+}

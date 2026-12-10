@@ -1,7 +1,62 @@
 <Solution>
-  <Project Path="frontend/frontend.esproj">
-    <Build />
-  </Project>
-  <Project Path="ViberEat.AppHost/ViberEat.AppHost.csproj" />
-  <Project Path="ViberEat.Server/ViberEat.Server.csproj" />
+  <Folder Name="/vibereat-app/">
+    <File Path="vibereat-app/package.json" />
+    <File Path="vibereat-app/vite.config.ts" />
+  </Folder>
+  <Folder Name="/vibereat-emails-app/">
+    <File Path="vibereat-emails-app/package.json" />
+    <File Path="vibereat-emails-app/vite.config.ts" />
+  </Folder>
+  <Folder Name="/foo-food-app/">
+    <File Path="foo-food-app/package.json" />
+    <File Path="foo-food-app/vite.config.ts" />
+  </Folder>
+  <Folder Name="/bar-food-app/">
+    <File Path="bar-food-app/package.json" />
+    <File Path="bar-food-app/vite.config.ts" />
+  </Folder>
+  <Folder Name="/kix-food-app/">
+    <File Path="kix-food-app/package.json" />
+    <File Path="kix-food-app/vite.config.ts" />
+  </Folder>
+  <Folder Name="/vibereat-admin-app/">
+    <File Path="vibereat-admin-app/package.json" />
+    <File Path="vibereat-admin-app/next.config.ts" />
+  </Folder>
+  <Project Path="ViberEat.ServiceDefaults/src/ViberEat.ServiceDefaults/ViberEat.ServiceDefaults.csproj" />
+  <Project Path="ViberEat.AppHost/src/ViberEat.AppHost/ViberEat.AppHost.csproj" />
+  <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api/ViberEat.Eaters.Api.csproj" />
+  <Project Path="ViberEat.Eaters/src/ViberEat.Eaters.Api.Dtos/ViberEat.Eaters.Api.Dtos.csproj" />
+  <Project Path="ViberEat.Eaters/test/ViberEat.Eaters.Api.Tests/ViberEat.Eaters.Api.Tests.csproj" />
+  <Project Path="ViberEat.Referential/src/ViberEat.Referential.Api/ViberEat.Referential.Api.csproj" />
+  <Project Path="ViberEat.Referential/src/ViberEat.Referential.Api.Dtos/ViberEat.Referential.Api.Dtos.csproj" />
+  <Project Path="ViberEat.Referential/test/ViberEat.Referential.Api.Tests/ViberEat.Referential.Api.Tests.csproj" />
+  <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api/ViberEat.CheckoutSystem.Gateways.Api.csproj" />
+  <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
+  <Project Path="ViberEat.CheckoutSystem.Gateways/test/ViberEat.CheckoutSystem.Gateways.Api.Tests/ViberEat.CheckoutSystem.Gateways.Api.Tests.csproj" />
+  <Project Path="VibeEat.Communications/src/VibeEat.Communications.Api/VibeEat.Communications.Api.csproj" />
+  <Project Path="VibeEat.Communications/src/VibeEat.Communications.Api.Dtos/VibeEat.Communications.Api.Dtos.csproj" />
+  <Project Path="VibeEat.Communications/test/VibeEat.Communications.Api.Tests/VibeEat.Communications.Api.Tests.csproj" />
+  <Project Path="ViberEat.Emails/src/ViberEat.Emails.Api/ViberEat.Emails.Api.csproj" />
+  <Project Path="ViberEat.Emails/src/ViberEat.Emails.Api.Dtos/ViberEat.Emails.Api.Dtos.csproj" />
+  <Project Path="ViberEat.Emails/test/ViberEat.Emails.Api.Tests/ViberEat.Emails.Api.Tests.csproj" />
+  <Project Path="ViberEaters.Admin/src/ViberEaters.Admin.Api/ViberEaters.Admin.Api.csproj" />
+  <Project Path="ViberEaters.Admin/src/ViberEaters.Admin.Api.Dtos/ViberEaters.Admin.Api.Dtos.csproj" />
+  <Project Path="ViberEaters.Admin/test/ViberEaters.Admin.Api.Tests/ViberEaters.Admin.Api.Tests.csproj" />
+  <Project Path="FooFood/src/FooFood.Api/FooFood.Api.csproj" />
+  <Project Path="FooFood/src/FooFood.Api.Dtos/FooFood.Api.Dtos.csproj" />
+  <Project Path="FooFood/test/FooFood.Api.Tests/FooFood.Api.Tests.csproj" />
+  <Project Path="KixFood/src/KixFood.Api/KixFood.Api.csproj" />
+  <Project Path="KixFood/src/KixFood.Api.Dtos/KixFood.Api.Dtos.csproj" />
+  <Project Path="KixFood/test/KixFood.Api.Tests/KixFood.Api.Tests.csproj" />
+  <Project Path="BarFood/src/BarFood.Api/BarFood.Api.csproj" />
+  <Project Path="BarFood/src/BarFood.Api.Dtos/BarFood.Api.Dtos.csproj" />
+  <Project Path="BarFood/test/BarFood.Api.Tests/BarFood.Api.Tests.csproj" />
+  <Project Path="ViberEat.AppHost/test/ViberEat.AppHost.Tests/ViberEat.AppHost.Tests.csproj" />
+  <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator/ViberEaters.Orchestrator.csproj" />
+  <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator.Dtos/ViberEaters.Orchestrator.Dtos.csproj" />
+  <Project Path="ViberEaters.Orchestrator/test/ViberEaters.Orchestrator.Tests/ViberEaters.Orchestrator.Tests.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/src/ViberEat.CheckoutSystemEvents/ViberEat.CheckoutSystemEvents.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/src/ViberEat.CheckoutSystemEvents.Dtos/ViberEat.CheckoutSystemEvents.Dtos.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/test/ViberEat.CheckoutSystemEvents.Tests/ViberEat.CheckoutSystemEvents.Tests.csproj" />
 </Solution>

@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+    <ProjectReference Include="../ViberEat.Eaters.Api.Dtos/ViberEat.Eaters.Api.Dtos.csproj" />
+    <ProjectReference Include="../../../ViberEat.ServiceDefaults/src/ViberEat.ServiceDefaults/ViberEat.ServiceDefaults.csproj" />
+  </ItemGroup>
+</Project>
