@@ -2,5 +2,7 @@
   <ItemGroup>
     <ProjectReference Include="../../src/VibeEat.Communications.Api/VibeEat.Communications.Api.csproj" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <ProjectReference Include="../../src/VibeEat.Communications.Api.Dtos/VibeEat.Communications.Api.Dtos.csproj" />
+    <None CopyToOutputDirectory="PreserveNewest" TargetPath="fixtures.json" Update="Fixtures/fixtures.json" />
   </ItemGroup>
 </Project>
