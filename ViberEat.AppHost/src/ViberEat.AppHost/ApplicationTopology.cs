@@ -8,5 +8,6 @@ internal static class ApplicationTopology
         var referential = builder.AddApi(postgres, "referential-api", "ViberEat.Referential", "referential");
         var eatersApi = builder.AddApi(postgres, "viber-eaters-api", "ViberEat.Eaters", "eaters");
         var adminApi = builder.AddApi(postgres, "admin-api", "ViberEaters.Admin", "administration");
+        var emailsApi = builder.AddApi(postgres, "emails-api", "ViberEat.Emails", "emails");
     }
 }
