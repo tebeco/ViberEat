@@ -1,0 +1,156 @@
+{
+  "UserEmailVerification": {
+    "valid": {
+      "messageId": "00000000-0000-4000-8000-000000000001",
+      "recipient": "recipient@example.invalid",
+      "template": "UserEmailVerification",
+      "templateVersion": 1,
+      "data": {
+        "code": "<VERIFICATION_CODE>",
+        "expiresAt": "2099-01-01T12:15:00Z"
+      }
+    },
+    "unknownTemplate": {
+      "messageId": "00000000-0000-4000-8000-000000000001",
+      "recipient": "recipient@example.invalid",
+      "template": "UnknownExampleTemplate",
+      "templateVersion": 1,
+      "data": {
+        "code": "<VERIFICATION_CODE>",
+        "expiresAt": "2099-01-01T12:15:00Z"
+      }
+    },
+    "missingRequiredData": {
+      "messageId": "00000000-0000-4000-8000-000000000001",
+      "recipient": "recipient@example.invalid",
+      "template": "UserEmailVerification",
+      "templateVersion": 1,
+      "data": {
+        "expiresAt": "2099-01-01T12:15:00Z"
+      }
+    }
+  },
+  "AdminInviteRequested": {
+    "valid": {
+      "messageId": "00000000-0000-4000-8000-000000000002",
+      "recipient": "recipient@example.invalid",
+      "template": "AdminInviteRequested",
+      "templateVersion": 1,
+      "data": {
+        "inviteId": "example-invite",
+        "requester": "requester@example.invalid",
+        "reviewActions": {
+          "approve": "ApproveAdminInvite",
+          "deny": "DenyAdminInvite"
+        }
+      }
+    },
+    "unknownTemplate": {
+      "messageId": "00000000-0000-4000-8000-000000000002",
+      "recipient": "recipient@example.invalid",
+      "template": "UnknownExampleTemplate",
+      "templateVersion": 1,
+      "data": {
+        "inviteId": "example-invite",
+        "requester": "requester@example.invalid",
+        "reviewActions": {
+          "approve": "ApproveAdminInvite",
+          "deny": "DenyAdminInvite"
+        }
+      }
+    },
+    "missingRequiredData": {
+      "messageId": "00000000-0000-4000-8000-000000000002",
+      "recipient": "recipient@example.invalid",
+      "template": "AdminInviteRequested",
+      "templateVersion": 1,
+      "data": {
+        "requester": "requester@example.invalid",
+        "reviewActions": {
+          "approve": "ApproveAdminInvite",
+          "deny": "DenyAdminInvite"
+        }
+      }
+    }
+  },
+  "AdminInviteDecided": {
+    "valid": {
+      "messageId": "00000000-0000-4000-8000-000000000003",
+      "recipient": "recipient@example.invalid",
+      "template": "AdminInviteDecided",
+      "templateVersion": 1,
+      "data": {
+        "inviteId": "example-invite",
+        "decision": "approved"
+      }
+    },
+    "unknownTemplate": {
+      "messageId": "00000000-0000-4000-8000-000000000003",
+      "recipient": "recipient@example.invalid",
+      "template": "UnknownExampleTemplate",
+      "templateVersion": 1,
+      "data": {
+        "inviteId": "example-invite",
+        "decision": "approved"
+      }
+    },
+    "missingRequiredData": {
+      "messageId": "00000000-0000-4000-8000-000000000003",
+      "recipient": "recipient@example.invalid",
+      "template": "AdminInviteDecided",
+      "templateVersion": 1,
+      "data": {
+        "decision": "approved"
+      }
+    }
+  },
+  "VendorAdminFirstLogin": {
+    "valid": {
+      "messageId": "00000000-0000-4000-8000-000000000004",
+      "recipient": "recipient@example.invalid",
+      "template": "VendorAdminFirstLogin",
+      "templateVersion": 1,
+      "data": {
+        "realm": "example-realm",
+        "username": "example-user",
+        "loginTarget": "VendorAdminLogin",
+        "credential": {
+          "value": "<ONE_USE_CREDENTIAL>",
+          "expiresAt": "2099-01-01T12:15:00Z",
+          "oneUse": true
+        }
+      }
+    },
+    "unknownTemplate": {
+      "messageId": "00000000-0000-4000-8000-000000000004",
+      "recipient": "recipient@example.invalid",
+      "template": "UnknownExampleTemplate",
+      "templateVersion": 1,
+      "data": {
+        "realm": "example-realm",
+        "username": "example-user",
+        "loginTarget": "VendorAdminLogin",
+        "credential": {
+          "value": "<ONE_USE_CREDENTIAL>",
+          "expiresAt": "2099-01-01T12:15:00Z",
+          "oneUse": true
+        }
+      }
+    },
+    "missingRequiredData": {
+      "messageId": "00000000-0000-4000-8000-000000000004",
+      "recipient": "recipient@example.invalid",
+      "template": "VendorAdminFirstLogin",
+      "templateVersion": 1,
+      "data": {
+        "username": "example-user",
+        "loginTarget": "VendorAdminLogin",
+        "credential": {
+          "value": "<ONE_USE_CREDENTIAL>",
+          "expiresAt": "2099-01-01T12:15:00Z",
+          "oneUse": true
+        }
+      }
+    }
+  }
+}
