@@ -1,0 +1,3 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup><ProjectReference Include="../../src/ViberEat.Keycloak.Setup/ViberEat.Keycloak.Setup.csproj" /></ItemGroup>
+</Project>
