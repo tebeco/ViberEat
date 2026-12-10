@@ -1,1 +1,3 @@
-<Solution />
+<Solution>
+  <Project Path="ViberEat.ServiceDefaults/src/ViberEat.ServiceDefaults/ViberEat.ServiceDefaults.csproj" />
+</Solution>
