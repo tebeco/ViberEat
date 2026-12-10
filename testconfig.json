@@ -1,0 +1,23 @@
+{
+  "$schema": "https://xunit.net/schema/current/xunit.testconfig.schema.json",
+  "platformOptions": {
+    "resultDirectory": "TestResults",
+    "Coverlet": {
+      "exclude": "[*.Test]*,[*.Tests]*",
+      "excludeByAttribute": "GeneratedCode,ExcludeFromCodeCoverage",
+      "excludeByFile": "**/Migrations/*.cs,**/SourceGenerationContext.cs,**/*.g.cs,**/samples/**/*.*",
+      "format": "cobertura",
+      "skipAutoProps": true,
+      "excludeAssembliesWithoutSources": "MissingAll"
+    }
+  },
+  "commandLineOptions": {
+    "minimum-expected-tests": 1,
+    "report-trx": true
+  },
+  "xUnit": {
+    "parallelMode": "collections",
+    "maxParallelThreads": 2,
+    "parallelAlgorithm": "conservative"
+  }
+}
