@@ -4,7 +4,8 @@
     "CheckoutSystemAuthority": "https://checkout-system-authority.example.test"
   },
   "callbacks": {
-    "viber-consumer": "https://consumer.example.test/callback"
+    "viber-consumer": "https://consumer.example.test/callback",
+    "viber-admin": "https://admin.example.test/callback"
   },
   "barfoodInstances": {
     "example-one": "example-vendor-one",

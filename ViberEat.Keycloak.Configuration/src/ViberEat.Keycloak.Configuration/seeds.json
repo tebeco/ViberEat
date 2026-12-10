@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "realm": "admins",
+    "count": 1,
+    "purpose": "central-bootstrap",
+    "realmRoles": [
+      "Admin"
+    ],
+    "requiredActions": [
+      "UPDATE_PASSWORD"
+    ]
+  }
+]
