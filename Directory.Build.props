@@ -1,0 +1,28 @@
+<Project>
+  <!-- https://learn.microsoft.com/visualstudio/msbuild/customize-your-build -->
+  <PropertyGroup Condition="'$(MSBuildProjectExtension)' == '.csproj'">
+    <TargetFramework>net11.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
+    <OutputType>Exe</OutputType>
+    <IsTestProject>true</IsTestProject>
+    <IsPackable>false</IsPackable>
+    <UseMicrosoftTestingPlatformRunner>true</UseMicrosoftTestingPlatformRunner>
+  </PropertyGroup>
+  <ItemGroup Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
+    <Using Include="Xunit" />
+    <PackageReference Include="xunit.v3" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.Testing.Extensions.TrxReport" PrivateAssets="all" />
+    <PackageReference Include="coverlet.MTP" PrivateAssets="all" />
+    <None Include="$(MSBuildThisFileDirectory)testconfig.json" Link="$(MSBuildProjectName).testconfig.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="RequireNativeXunitRunner" BeforeTargets="CoreCompile" Condition="$(MSBuildProjectName.EndsWith('.Tests'))">
+    <Error Condition="'$(UseMicrosoftTestingPlatformRunner)' != 'true' Or '$(IsTestingPlatformApplication)' != 'true'" Text="Use native xUnit on Microsoft.Testing.Platform for test projects." />
+    <Error Condition="'@(PackageReference->WithMetadataValue('Identity','Microsoft.NET.Test.Sdk'))@(PackageReference->WithMetadataValue('Identity','xunit.runner.visualstudio'))' != ''" Text="VSTest packages must not be used by native MTP projects." />
+  </Target>
+</Project>

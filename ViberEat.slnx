@@ -1,7 +1,1 @@
-<Solution>
-  <Project Path="frontend/frontend.esproj">
-    <Build />
-  </Project>
-  <Project Path="ViberEat.AppHost/ViberEat.AppHost.csproj" />
-  <Project Path="ViberEat.Server/ViberEat.Server.csproj" />
-</Solution>
+<Solution />
