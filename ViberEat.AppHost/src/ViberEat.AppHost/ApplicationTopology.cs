@@ -17,5 +17,8 @@ internal static class ApplicationTopology
 
         var eaters = builder.AddVite("vibereat-app", eatersApi, "VIBER_EATERS_API_PROXY_TARGET");
         eatersApi.WithExternalHttpEndpoints().PublishWithContainerFiles(eaters, "wwwroot");
+        var admin = builder.AddNextJsApp("vibereat-admin-app", "../../../vibereat-admin-app")
+            .WithReference(adminApi).WaitFor(adminApi).WithEnvironment("ADMIN_API_URL", adminApi.GetEndpoint("http"))
+            .WithOtlpExporter(OtlpProtocol.HttpProtobuf);
     }
 }
