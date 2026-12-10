@@ -36,6 +36,15 @@
         "publicClient": true
       },
       "adminRole": true
+    },
+    {
+      "realm": "KixFood",
+      "registrationAllowed": false,
+      "browser": {
+        "clientId": "kixfood-spa",
+        "publicClient": true
+      },
+      "adminRole": true
     }
   ]
 }
