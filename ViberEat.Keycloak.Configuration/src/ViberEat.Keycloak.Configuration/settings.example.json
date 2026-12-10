@@ -3,7 +3,9 @@
     "ViberEatAuthority": "https://vibereat-authority.example.test",
     "CheckoutSystemAuthority": "https://checkout-system-authority.example.test"
   },
-  "callbacks": {},
+  "callbacks": {
+    "viber-consumer": "https://consumer.example.test/callback"
+  },
   "barfoodInstances": {
     "example-one": "example-vendor-one",
     "example-two": "example-vendor-two"
