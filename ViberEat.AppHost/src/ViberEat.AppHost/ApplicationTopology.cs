@@ -14,5 +14,8 @@ internal static class ApplicationTopology
         var barApi = builder.AddApi(postgres, "bar-food-api", "BarFood", "bar_food");
         builder.AddWorker("orchestrator", "ViberEaters.Orchestrator", referential, gateways, communications);
         builder.AddWorker("checkout-events", "ViberEat.CheckoutSystemEvents", referential);
+
+        var eaters = builder.AddVite("vibereat-app", eatersApi, "VIBER_EATERS_API_PROXY_TARGET");
+        eatersApi.WithExternalHttpEndpoints().PublishWithContainerFiles(eaters, "wwwroot");
     }
 }

@@ -1,4 +1,8 @@
 <Solution>
+  <Folder Name="/vibereat-app/">
+    <File Path="vibereat-app/package.json" />
+    <File Path="vibereat-app/vite.config.ts" />
+  </Folder>
   <Project Path="ViberEat.ServiceDefaults/src/ViberEat.ServiceDefaults/ViberEat.ServiceDefaults.csproj" />
   <Project Path="ViberEat.AppHost/src/ViberEat.AppHost/ViberEat.AppHost.csproj" />
   <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
