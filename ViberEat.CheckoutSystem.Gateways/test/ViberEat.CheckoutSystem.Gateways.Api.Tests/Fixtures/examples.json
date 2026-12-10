@@ -1,0 +1,536 @@
+{
+  "providerAccounts": [
+    {
+      "version": 1,
+      "accountId": "10",
+      "email": "Alex@example.test",
+      "consumerFirstName": "Alex",
+      "consumerLastName": "River",
+      "currency": "EUR",
+      "cashBalance": "25.50",
+      "transactions": [
+        {
+          "transactionId": "credit-7",
+          "amount": "30.50",
+          "ticket": {
+            "ticketId": "receipt-8"
+          }
+        },
+        {
+          "transactionId": "debit-8",
+          "amount": "-5.00",
+          "ticket": {
+            "ticketId": "receipt-8"
+          }
+        }
+      ],
+      "badgeIds": [
+        "42",
+        "43"
+      ]
+    },
+    {
+      "version": 1,
+      "accountId": "10",
+      "email": "alex@example.test",
+      "consumerFirstName": "Alex",
+      "consumerLastName": "River",
+      "currency": "EUR",
+      "cashBalance": "25.50",
+      "transactions": [
+        {
+          "transactionId": "credit-7",
+          "amount": "30.50",
+          "ticket": {
+            "ticketId": "receipt-8"
+          }
+        },
+        {
+          "transactionId": "debit-8",
+          "amount": "-5.00",
+          "ticket": {
+            "ticketId": "receipt-8"
+          }
+        }
+      ],
+      "badgeIds": [
+        "42"
+      ]
+    }
+  ],
+  "vendorEvents": [
+    {
+      "version": 1,
+      "type": "account.created",
+      "eventId": "a-1",
+      "checkoutSystemVendorType": "vendor-a",
+      "checkoutSystemVendorId": "1",
+      "accountId": "10",
+      "revision": 1,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "Alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "25.50",
+        "transactions": [
+          {
+            "transactionId": "credit-7",
+            "amount": "30.50",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          },
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42",
+          "43"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "type": "account.created",
+      "eventId": "b-1",
+      "checkoutSystemVendorType": "vendor-b",
+      "checkoutSystemVendorId": "1",
+      "accountId": "10",
+      "revision": 1,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "25.50",
+        "transactions": [
+          {
+            "transactionId": "credit-7",
+            "amount": "30.50",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          },
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "type": "account.updated",
+      "eventId": "a-2",
+      "checkoutSystemVendorType": "vendor-a",
+      "checkoutSystemVendorId": "1",
+      "accountId": "10",
+      "revision": 2,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "Alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "20.00",
+        "transactions": [
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "type": "account.deleted",
+      "eventId": "a-3",
+      "checkoutSystemVendorType": "vendor-a",
+      "checkoutSystemVendorId": "1",
+      "accountId": "10",
+      "revision": 3
+    }
+  ],
+  "importedAccounts": [
+    {
+      "version": 1,
+      "operation": "replace",
+      "eventId": "a-1",
+      "checkoutSystemId": "501",
+      "accountId": "10",
+      "revision": 1,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "Alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "25.50",
+        "transactions": [
+          {
+            "transactionId": "credit-7",
+            "amount": "30.50",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          },
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42",
+          "43"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "operation": "replace",
+      "eventId": "b-1",
+      "checkoutSystemId": "502",
+      "accountId": "10",
+      "revision": 1,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "25.50",
+        "transactions": [
+          {
+            "transactionId": "credit-7",
+            "amount": "30.50",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          },
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "operation": "replace",
+      "eventId": "a-2",
+      "checkoutSystemId": "501",
+      "accountId": "10",
+      "revision": 2,
+      "account": {
+        "version": 1,
+        "accountId": "10",
+        "email": "Alex@example.test",
+        "consumerFirstName": "Alex",
+        "consumerLastName": "River",
+        "currency": "EUR",
+        "cashBalance": "20.00",
+        "transactions": [
+          {
+            "transactionId": "debit-8",
+            "amount": "-5.00",
+            "ticket": {
+              "ticketId": "receipt-8"
+            }
+          }
+        ],
+        "badgeIds": [
+          "42"
+        ]
+      }
+    },
+    {
+      "version": 1,
+      "operation": "delete",
+      "eventId": "a-3",
+      "checkoutSystemId": "501",
+      "accountId": "10",
+      "revision": 3
+    }
+  ],
+  "checkpoints": [
+    {
+      "version": 1,
+      "checkoutSystemId": "501",
+      "synchronizationId": "sync-1",
+      "watermark": 3
+    }
+  ],
+  "scans": [
+    {
+      "version": 1,
+      "checkoutSystemId": "501",
+      "badgeId": "42"
+    },
+    {
+      "version": 1,
+      "checkoutSystemId": "502",
+      "badgeId": "42"
+    }
+  ],
+  "http": {
+    "listSystems": {
+      "response": {
+        "version": 1,
+        "systems": [
+          {
+            "version": 1,
+            "id": "501",
+            "checkoutSystemVendorType": "vendor-a",
+            "checkoutSystemVendorId": "1"
+          },
+          {
+            "version": 1,
+            "id": "502",
+            "checkoutSystemVendorType": "vendor-b",
+            "checkoutSystemVendorId": "1"
+          }
+        ]
+      }
+    },
+    "synchronize": {
+      "path": "501",
+      "idempotencyKey": "request-1",
+      "request": {
+        "version": 1,
+        "afterWatermark": 0
+      },
+      "response": {
+        "version": 1,
+        "checkoutSystemId": "501",
+        "synchronizationId": "sync-1",
+        "afterWatermark": 0
+      }
+    },
+    "apply": {
+      "request": {
+        "version": 1,
+        "operation": "delete",
+        "eventId": "a-3",
+        "checkoutSystemId": "501",
+        "accountId": "10",
+        "revision": 3
+      },
+      "response": {
+        "version": 1,
+        "outcome": "applied",
+        "checkoutSystemId": "501",
+        "accountId": "10",
+        "eventId": "a-3",
+        "currentRevision": 3
+      }
+    },
+    "query": {
+      "request": {
+        "version": 1,
+        "normalizedEmail": "alex@example.test"
+      },
+      "response": {
+        "version": 1,
+        "accounts": [
+          {
+            "version": 1,
+            "checkoutSystemId": "501",
+            "accountId": "10",
+            "revision": 1,
+            "account": {
+              "version": 1,
+              "accountId": "10",
+              "email": "Alex@example.test",
+              "consumerFirstName": "Alex",
+              "consumerLastName": "River",
+              "currency": "EUR",
+              "cashBalance": "25.50",
+              "transactions": [
+                {
+                  "transactionId": "credit-7",
+                  "amount": "30.50",
+                  "ticket": {
+                    "ticketId": "receipt-8"
+                  }
+                },
+                {
+                  "transactionId": "debit-8",
+                  "amount": "-5.00",
+                  "ticket": {
+                    "ticketId": "receipt-8"
+                  }
+                }
+              ],
+              "badgeIds": [
+                "42",
+                "43"
+              ]
+            }
+          },
+          {
+            "version": 1,
+            "checkoutSystemId": "502",
+            "accountId": "10",
+            "revision": 1,
+            "account": {
+              "version": 1,
+              "accountId": "10",
+              "email": "alex@example.test",
+              "consumerFirstName": "Alex",
+              "consumerLastName": "River",
+              "currency": "EUR",
+              "cashBalance": "25.50",
+              "transactions": [
+                {
+                  "transactionId": "credit-7",
+                  "amount": "30.50",
+                  "ticket": {
+                    "ticketId": "receipt-8"
+                  }
+                },
+                {
+                  "transactionId": "debit-8",
+                  "amount": "-5.00",
+                  "ticket": {
+                    "ticketId": "receipt-8"
+                  }
+                }
+              ],
+              "badgeIds": [
+                "42"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "profile": {
+      "response": {
+        "version": 1,
+        "checkoutSystemId": "501",
+        "accountId": "10",
+        "revision": 1,
+        "account": {
+          "version": 1,
+          "accountId": "10",
+          "email": "Alex@example.test",
+          "consumerFirstName": "Alex",
+          "consumerLastName": "River",
+          "currency": "EUR",
+          "cashBalance": "25.50",
+          "transactions": [
+            {
+              "transactionId": "credit-7",
+              "amount": "30.50",
+              "ticket": {
+                "ticketId": "receipt-8"
+              }
+            },
+            {
+              "transactionId": "debit-8",
+              "amount": "-5.00",
+              "ticket": {
+                "ticketId": "receipt-8"
+              }
+            }
+          ],
+          "badgeIds": [
+            "42",
+            "43"
+          ]
+        }
+      }
+    },
+    "verifiedEmail": {
+      "response": {
+        "version": 1,
+        "normalizedEmail": "alex@example.test",
+        "verified": false
+      }
+    },
+    "issueChallenge": {
+      "idempotencyKey": "challenge-1",
+      "request": {
+        "version": 1,
+        "normalizedEmail": "alex@example.test"
+      },
+      "response": {
+        "version": 1,
+        "challengeId": "id-1"
+      }
+    },
+    "verifyChallenge": {
+      "idempotencyKey": "verify-1",
+      "request": {
+        "version": 1,
+        "proof": "fake-proof"
+      },
+      "response": {
+        "version": 1,
+        "normalizedEmail": "alex@example.test",
+        "verified": true
+      }
+    }
+  },
+  "errors": {
+    "400": {
+      "version": 1,
+      "code": "invalid_request",
+      "message": "The request body is invalid."
+    },
+    "404": {
+      "version": 1,
+      "code": "unknown_system",
+      "message": "The checkout system was not found."
+    },
+    "409": {
+      "version": 1,
+      "code": "revision_conflict",
+      "message": "The account revision has already been used."
+    },
+    "422": {
+      "version": 1,
+      "code": "invalid_challenge",
+      "message": "The challenge proof is invalid."
+    },
+    "503": {
+      "version": 1,
+      "code": "unavailable",
+      "message": "The service is temporarily unavailable."
+    }
+  }
+}
