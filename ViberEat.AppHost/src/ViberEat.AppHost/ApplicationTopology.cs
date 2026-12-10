@@ -13,5 +13,6 @@ internal static class ApplicationTopology
         var kixApi = builder.AddApi(postgres, "kix-food-api", "KixFood", "kix_food");
         var barApi = builder.AddApi(postgres, "bar-food-api", "BarFood", "bar_food");
         builder.AddWorker("orchestrator", "ViberEaters.Orchestrator", referential, gateways, communications);
+        builder.AddWorker("checkout-events", "ViberEat.CheckoutSystemEvents", referential);
     }
 }
