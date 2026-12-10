@@ -24,5 +24,11 @@ internal static class ApplicationTopology
         var foo = builder.AddVite("foo-food-app", fooApi);
         var kix = builder.AddVite("kix-food-app", kixApi);
         var bar = builder.AddVite("bar-food-app", barApi);
+
+        if (builder.ExecutionContext.IsRunMode)
+        {
+            var authorities = new LocalAuthorities(builder, postgres);
+            var central = authorities.AddServer("ViberEatAuthority", "vibereat_authority", 8511);
+        }
     }
 }
