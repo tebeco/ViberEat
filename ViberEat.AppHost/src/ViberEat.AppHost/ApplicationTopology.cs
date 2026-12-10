@@ -21,5 +21,6 @@ internal static class ApplicationTopology
             .WithReference(adminApi).WaitFor(adminApi).WithEnvironment("ADMIN_API_URL", adminApi.GetEndpoint("http"))
             .WithOtlpExporter(OtlpProtocol.HttpProtobuf);
         var inbox = builder.AddVite("vibereat-emails-app", emailsApi);
+        var foo = builder.AddVite("foo-food-app", fooApi);
     }
 }
