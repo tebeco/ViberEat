@@ -28,4 +28,7 @@
   <Project Path="BarFood/src/BarFood.Api.Dtos/BarFood.Api.Dtos.csproj" />
   <Project Path="BarFood/src/BarFood.Api/BarFood.Api.csproj" />
   <Project Path="BarFood/test/BarFood.Api.Tests/BarFood.Api.Tests.csproj" />
+  <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator.Dtos/ViberEaters.Orchestrator.Dtos.csproj" />
+  <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator/ViberEaters.Orchestrator.csproj" />
+  <Project Path="ViberEaters.Orchestrator/test/ViberEaters.Orchestrator.Tests/ViberEaters.Orchestrator.Tests.csproj" />
 </Solution>
