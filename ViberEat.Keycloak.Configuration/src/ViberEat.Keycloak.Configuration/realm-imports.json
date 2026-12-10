@@ -16,6 +16,15 @@
         "publicClient": false
       },
       "adminRole": true
+    },
+    {
+      "realm": "emails",
+      "registrationAllowed": false,
+      "browser": {
+        "clientId": "vibereat-emails-web",
+        "publicClient": true,
+        "audience": "vibereat-emails"
+      }
     }
   ],
   "CheckoutSystemAuthority": []
