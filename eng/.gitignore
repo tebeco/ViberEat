@@ -1,0 +1,4 @@
+# Local-only realm settings and renderer output; do not check in generated imports.
+/realm-settings.local.json
+/rendered-realms/
+.render-realms-*/
