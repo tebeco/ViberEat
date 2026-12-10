@@ -29,6 +29,7 @@ internal static class ApplicationTopology
         {
             var authorities = new LocalAuthorities(builder, postgres);
             var central = authorities.AddServer("ViberEatAuthority", "vibereat_authority", 8511);
+            var vendors = authorities.AddServer("CheckoutSystemAuthority", "checkout_authority", 8513);
         }
     }
 }
