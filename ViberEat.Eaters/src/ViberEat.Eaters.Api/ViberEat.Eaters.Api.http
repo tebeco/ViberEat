@@ -1,0 +1,7 @@
+@Api_HostAddress = http://localhost:5483
+
+GET {{Api_HostAddress}}/health
+
+###
+
+GET {{Api_HostAddress}}/alive
