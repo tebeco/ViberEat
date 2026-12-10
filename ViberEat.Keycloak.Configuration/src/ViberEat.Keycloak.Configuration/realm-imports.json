@@ -1,4 +1,13 @@
 {
-  "ViberEatAuthority": [],
+  "ViberEatAuthority": [
+    {
+      "realm": "consumers",
+      "registrationAllowed": true,
+      "browser": {
+        "clientId": "viber-consumer",
+        "publicClient": true
+      }
+    }
+  ],
   "CheckoutSystemAuthority": []
 }
