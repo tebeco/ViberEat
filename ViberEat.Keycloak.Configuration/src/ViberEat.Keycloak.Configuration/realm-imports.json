@@ -45,6 +45,15 @@
         "publicClient": true
       },
       "adminRole": true
+    },
+    {
+      "realm": "BarFood",
+      "registrationAllowed": false,
+      "browser": {
+        "clientId": "barfood-spa",
+        "publicClient": true
+      },
+      "adminRole": true
     }
   ]
 }

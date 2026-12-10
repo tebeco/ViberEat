@@ -8,7 +8,8 @@
     "viber-admin": "https://admin.example.test/callback",
     "vibereat-emails-web": "https://inbox.example.test/callback",
     "foofood-spa": "https://foofood.example.test/callback",
-    "kixfood-spa": "https://kixfood.example.test/callback"
+    "kixfood-spa": "https://kixfood.example.test/callback",
+    "barfood-spa": "https://barfood.example.test/callback"
   },
   "barfoodInstances": {
     "example-one": "example-vendor-one",

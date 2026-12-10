@@ -35,6 +35,7 @@ internal static class ApplicationTopology
             authorities.AddRealm(central, "emails", "vibereat-emails-web", "vibereat-emails", emailsApi, inbox, 5174, consumers, admins);
             authorities.AddRealm(vendors, "FooFood", "foofood-spa", "foofood-spa", fooApi, foo, 5176);
             authorities.AddRealm(vendors, "KixFood", "kixfood-spa", "kixfood-spa", kixApi, kix, 5177);
+            authorities.AddRealm(vendors, "BarFood", "barfood-spa", "barfood-spa", barApi, bar, 5178);
             authorities.Render();
         }
     }
