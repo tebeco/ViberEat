@@ -27,5 +27,15 @@
       }
     }
   ],
-  "CheckoutSystemAuthority": []
+  "CheckoutSystemAuthority": [
+    {
+      "realm": "FooFood",
+      "registrationAllowed": false,
+      "browser": {
+        "clientId": "foofood-spa",
+        "publicClient": true
+      },
+      "adminRole": true
+    }
+  ]
 }
