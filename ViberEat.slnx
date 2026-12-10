@@ -15,6 +15,10 @@
     <File Path="foo-food-app/package.json" />
     <File Path="foo-food-app/vite.config.ts" />
   </Folder>
+  <Folder Name="/kix-food-app/">
+    <File Path="kix-food-app/package.json" />
+    <File Path="kix-food-app/vite.config.ts" />
+  </Folder>
   <Project Path="ViberEat.ServiceDefaults/src/ViberEat.ServiceDefaults/ViberEat.ServiceDefaults.csproj" />
   <Project Path="ViberEat.AppHost/src/ViberEat.AppHost/ViberEat.AppHost.csproj" />
   <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
