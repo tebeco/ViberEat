@@ -4,4 +4,7 @@
   <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
   <Project Path="ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api/ViberEat.CheckoutSystem.Gateways.Api.csproj" />
   <Project Path="ViberEat.CheckoutSystem.Gateways/test/ViberEat.CheckoutSystem.Gateways.Api.Tests/ViberEat.CheckoutSystem.Gateways.Api.Tests.csproj" />
+  <Project Path="VibeEat.Communications/src/VibeEat.Communications.Api.Dtos/VibeEat.Communications.Api.Dtos.csproj" />
+  <Project Path="VibeEat.Communications/src/VibeEat.Communications.Api/VibeEat.Communications.Api.csproj" />
+  <Project Path="VibeEat.Communications/test/VibeEat.Communications.Api.Tests/VibeEat.Communications.Api.Tests.csproj" />
 </Solution>
