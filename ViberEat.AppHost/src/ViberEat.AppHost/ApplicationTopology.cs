@@ -32,6 +32,7 @@ internal static class ApplicationTopology
             var vendors = authorities.AddServer("CheckoutSystemAuthority", "checkout_authority", 8513);
             var consumers = authorities.AddRealm(central, "consumers", "viber-consumer", "viber-consumer", eatersApi, eaters, 5173);
             var admins = authorities.AddRealm(central, "admins", "viber-admin", "viber-admin", adminApi, admin, 5175);
+            authorities.AddRealm(central, "emails", "vibereat-emails-web", "vibereat-emails", emailsApi, inbox, 5174, consumers, admins);
             authorities.Render();
         }
     }
