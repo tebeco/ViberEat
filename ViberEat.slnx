@@ -19,4 +19,7 @@
   <Project Path="ViberEat.Emails/src/ViberEat.Emails.Api.Dtos/ViberEat.Emails.Api.Dtos.csproj" />
   <Project Path="ViberEat.Emails/src/ViberEat.Emails.Api/ViberEat.Emails.Api.csproj" />
   <Project Path="ViberEat.Emails/test/ViberEat.Emails.Api.Tests/ViberEat.Emails.Api.Tests.csproj" />
+  <Project Path="FooFood/src/FooFood.Api.Dtos/FooFood.Api.Dtos.csproj" />
+  <Project Path="FooFood/src/FooFood.Api/FooFood.Api.csproj" />
+  <Project Path="FooFood/test/FooFood.Api.Tests/FooFood.Api.Tests.csproj" />
 </Solution>
