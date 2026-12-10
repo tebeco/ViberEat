@@ -61,4 +61,6 @@
   <Project Path="ViberEat.Keycloak.Configuration/src/ViberEat.Keycloak.Configuration/ViberEat.Keycloak.Configuration.csproj" />
   <Project Path="ViberEat.Keycloak.Setup/src/ViberEat.Keycloak.Setup/ViberEat.Keycloak.Setup.csproj" />
   <Project Path="ViberEat.Keycloak.Setup/test/ViberEat.Keycloak.Setup.Tests/ViberEat.Keycloak.Setup.Tests.csproj" />
+  <Project Path="ViberEat.AppHost/test/ViberEat.AppHost.Tests/ViberEat.AppHost.Tests.csproj" />
+  <Project Path="ViberEat.Keycloak.Configuration/test/ViberEat.Keycloak.Configuration.Tests/ViberEat.Keycloak.Configuration.Tests.csproj" />
 </Solution>
