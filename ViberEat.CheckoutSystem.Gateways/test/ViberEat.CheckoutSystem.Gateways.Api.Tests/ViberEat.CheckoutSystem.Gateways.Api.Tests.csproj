@@ -2,5 +2,7 @@
   <ItemGroup>
     <ProjectReference Include="../../src/ViberEat.CheckoutSystem.Gateways.Api/ViberEat.CheckoutSystem.Gateways.Api.csproj" />
     <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" />
+    <ProjectReference Include="../../src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
+    <None CopyToOutputDirectory="PreserveNewest" TargetPath="examples.json" Update="Fixtures/examples.json" />
   </ItemGroup>
 </Project>

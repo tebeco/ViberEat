@@ -2,5 +2,7 @@
   <ItemGroup>
     <ProjectReference Include="../../src/ViberEat.CheckoutSystemEvents/ViberEat.CheckoutSystemEvents.csproj" />
     <ProjectReference Include="../../src/ViberEat.CheckoutSystemEvents.Dtos/ViberEat.CheckoutSystemEvents.Dtos.csproj" />
+    <None Include="../../../ViberEat.CheckoutSystem.Gateways/test/ViberEat.CheckoutSystem.Gateways.Api.Tests/Fixtures/examples.json" Link="examples.json" CopyToOutputDirectory="PreserveNewest" TargetPath="examples.json" />
+    <Compile Include="../../../ViberEat.CheckoutSystem.Gateways/test/ViberEat.CheckoutSystem.Gateways.Api.Tests/Contracts/ContractFixture.cs" Link="ContractFixture.cs" />
   </ItemGroup>
 </Project>

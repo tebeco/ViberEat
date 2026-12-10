@@ -1,1 +1,5 @@
-<Project Sdk="Microsoft.NET.Sdk" />
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../../ViberEat.CheckoutSystem.Gateways/src/ViberEat.CheckoutSystem.Gateways.Api.Dtos/ViberEat.CheckoutSystem.Gateways.Api.Dtos.csproj" />
+  </ItemGroup>
+</Project>
