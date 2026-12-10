@@ -31,4 +31,7 @@
   <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator.Dtos/ViberEaters.Orchestrator.Dtos.csproj" />
   <Project Path="ViberEaters.Orchestrator/src/ViberEaters.Orchestrator/ViberEaters.Orchestrator.csproj" />
   <Project Path="ViberEaters.Orchestrator/test/ViberEaters.Orchestrator.Tests/ViberEaters.Orchestrator.Tests.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/src/ViberEat.CheckoutSystemEvents.Dtos/ViberEat.CheckoutSystemEvents.Dtos.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/src/ViberEat.CheckoutSystemEvents/ViberEat.CheckoutSystemEvents.csproj" />
+  <Project Path="ViberEat.CheckoutSystemEvents/test/ViberEat.CheckoutSystemEvents.Tests/ViberEat.CheckoutSystemEvents.Tests.csproj" />
 </Solution>
