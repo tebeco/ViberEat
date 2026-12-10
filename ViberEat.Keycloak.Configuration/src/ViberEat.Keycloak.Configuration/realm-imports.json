@@ -7,6 +7,15 @@
         "clientId": "viber-consumer",
         "publicClient": true
       }
+    },
+    {
+      "realm": "admins",
+      "registrationAllowed": false,
+      "browser": {
+        "clientId": "viber-admin",
+        "publicClient": false
+      },
+      "adminRole": true
     }
   ],
   "CheckoutSystemAuthority": []
