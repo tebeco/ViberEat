@@ -5,5 +5,6 @@ internal static class ApplicationTopology
         var postgres = builder.AddPostgres("postgres").WithImage("postgres", "18").WithDataVolume();
         var gateways = builder.AddApi(postgres, "checkout-gateways-api", "ViberEat.CheckoutSystem.Gateways", "checkout_gateways");
         var communications = builder.AddApi(postgres, "communications-api", "VibeEat.Communications", "communications");
+        var referential = builder.AddApi(postgres, "referential-api", "ViberEat.Referential", "referential");
     }
 }
