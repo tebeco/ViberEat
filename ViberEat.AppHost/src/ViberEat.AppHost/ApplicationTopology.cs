@@ -23,5 +23,6 @@ internal static class ApplicationTopology
         var inbox = builder.AddVite("vibereat-emails-app", emailsApi);
         var foo = builder.AddVite("foo-food-app", fooApi);
         var kix = builder.AddVite("kix-food-app", kixApi);
+        var bar = builder.AddVite("bar-food-app", barApi);
     }
 }
