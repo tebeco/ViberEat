@@ -1,0 +1,14 @@
+# ViberEat roadmap
+
+[GitHub roadmap #1](https://github.com/tebeco/ViberEat/issues/1) and its native sub-issues are the source of truth for requirements, priorities and acceptance criteria. The table links the implementation waves; there is no repository scheduler or automated merge tool.
+
+| Wave | Independent leaves |
+|---|---|
+| p0 | [#10](https://github.com/tebeco/ViberEat/issues/10) build and roadmap, [#11](https://github.com/tebeco/ViberEat/issues/11) baseline, [#12](https://github.com/tebeco/ViberEat/issues/12) checkout-contract, [#13](https://github.com/tebeco/ViberEat/issues/13) mail-contract, [#14](https://github.com/tebeco/ViberEat/issues/14) realms |
+| p1 | [#15](https://github.com/tebeco/ViberEat/issues/15) infra, [#16](https://github.com/tebeco/ViberEat/issues/16) referential-model, [#17](https://github.com/tebeco/ViberEat/issues/17) mailbox, [#18](https://github.com/tebeco/ViberEat/issues/18) comms, [#19](https://github.com/tebeco/ViberEat/issues/19) registry, [#20](https://github.com/tebeco/ViberEat/issues/20) foo-api, [#21](https://github.com/tebeco/ViberEat/issues/21) kix-api, [#22](https://github.com/tebeco/ViberEat/issues/22) bar-api, [#23](https://github.com/tebeco/ViberEat/issues/23) admin-foundation |
+| p2 | [#24](https://github.com/tebeco/ViberEat/issues/24) ref-behavior, [#25](https://github.com/tebeco/ViberEat/issues/25) consumer-api, [#26](https://github.com/tebeco/ViberEat/issues/26) pull-adapters, [#27](https://github.com/tebeco/ViberEat/issues/27) orchestrator-import, [#28](https://github.com/tebeco/ViberEat/issues/28) event-function, [#29](https://github.com/tebeco/ViberEat/issues/29) admin-operations, [#30](https://github.com/tebeco/ViberEat/issues/30) inbox-ui, [#31](https://github.com/tebeco/ViberEat/issues/31) foo-ui, [#32](https://github.com/tebeco/ViberEat/issues/32) kix-ui, [#33](https://github.com/tebeco/ViberEat/issues/33) bar-ui, [#34](https://github.com/tebeco/ViberEat/issues/34) first-use-decision |
+| p3 | [#35](https://github.com/tebeco/ViberEat/issues/35) consumer-ui, [#36](https://github.com/tebeco/ViberEat/issues/36) admin-ui, [#37](https://github.com/tebeco/ViberEat/issues/37) notification-functions, [#38](https://github.com/tebeco/ViberEat/issues/38) onboarding |
+| p4 | [#39](https://github.com/tebeco/ViberEat/issues/39) composition, [#40](https://github.com/tebeco/ViberEat/issues/40) test-harness |
+| p5 | [#41](https://github.com/tebeco/ViberEat/issues/41) e2e-eater, [#42](https://github.com/tebeco/ViberEat/issues/42) e2e-checkout, [#43](https://github.com/tebeco/ViberEat/issues/43) e2e-admin, [#44](https://github.com/tebeco/ViberEat/issues/44) runbook |
+
+The bootstrap decision in [#34](https://github.com/tebeco/ViberEat/issues/34) is still reserved for the owner. See the [startup guide](../README.md) and [repository layout](repository-layout.md) for running the applications and tests.
